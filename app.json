@@ -32,7 +32,16 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single",
+      "name": "مخطط الراتب",
+      "shortName": "مخطط الراتب",
+      "lang": "ar",
+      "display": "standalone",
+      "orientation": "portrait",
+      "themeColor": "#0D3B38",
+      "backgroundColor": "#0D3B38"
     },
     "extra": {
       "supportsRTL": true
